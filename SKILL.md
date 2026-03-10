@@ -112,7 +112,6 @@ Most modern systems use little-endian byte order.
 
 ## Related
 
-- [Back to x-cmd Skill](../../SKILL.md)
 - [x-cmd cpu module](https://x-cmd.com/mod/cpu)
 - Linux `/proc/cpuinfo` documentation
 - macOS `sysctl` manual page
